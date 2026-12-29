@@ -15,7 +15,7 @@ So I now start with those things. At work I've built an offline app for field te
 ## What I'm building
 
 **[Lengai](https://github.com/muturierick/lengai-case-study)** is an Android money app for Kenyan households and small businesses, in English and Kiswahili. It reads the messages M-Pesa and banks already send, and works offline. Its AI assistant never does the arithmetic: tested code does, and every amount in a reply is checked against the data behind it.
-*I use it every day. It isn't on public release yet.*
+*Available for Android at [lengai.co.ke](https://lengai.co.ke/get/). I use it every day.*
 
 **[StoryYetu](https://github.com/muturierick/storyyetu-case-study)** is a home for Kenyan creative work, with tickets, recordings and memberships paid by M-Pesa.
 *In testing, not launched.*
@@ -36,6 +36,6 @@ TypeScript, Python and SQL · React, Next.js, React Native and Expo · Postgres 
 
 ## Why you'll see little code here
 
-Most of my work belongs to clients, my employer or products I haven't released, so those repositories are private. The case studies explain how they work, and I'm happy to walk you through the engineering.
+Most of my work belongs to clients, my employer or products whose code I keep closed, so those repositories are private. The case studies explain how they work, and I'm happy to walk you through the engineering.
 
 **Talk to me:** [hello@lioncodesolutions.co.ke](mailto:hello@lioncodesolutions.co.ke) · [LinkedIn](https://www.linkedin.com/in/muturi-erick) · [lioncodesolutions.co.ke](https://lioncodesolutions.co.ke)
