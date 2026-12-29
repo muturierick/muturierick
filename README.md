@@ -10,11 +10,11 @@ I studied computer science at Kenyatta University and started out building web a
 
 I led technology and field operations for a trial of an AI tutor in Kenyan public schools. The model was the easy part. Whether a lesson worked came down to the devices, the internet connection and whether the teacher felt the tool was theirs.
 
-So I now start with those things. At work I've built an offline app for field teams, a research assistant that links its answers to real sources, and a Python pipeline that turns monthly finance spreadsheets into checked tables for Power BI. I've also taught colleagues to use AI safely.
+So I now start with those things. At work I've built an offline app for field teams, a research assistant that links its answers to real sources, and a Python pipeline that turns monthly finance spreadsheets into checked tables for Power BI. I've worked extensively with language models, including OpenAI's and Claude, and taught colleagues to use AI safely.
 
 ## What I'm building
 
-**[Lengai](https://github.com/muturierick/lengai-case-study)** is an Android money app for Kenyan households and small businesses, in English and Kiswahili. It reads the messages M-Pesa and banks already send, and works offline. Its AI assistant never does the arithmetic: tested code does, and every amount in a reply is checked against the data behind it.
+**[Lengai](https://github.com/muturierick/lengai-case-study)** is an Android money app for Kenyan households and small businesses, in English and Kiswahili. It reads the messages M-Pesa and banks already send, and works offline. Its AI assistant never does the arithmetic: tested code does, and every amount in a reply is checked against the data behind it. [The number checker is open to read](https://github.com/muturierick/figure-check).
 *Available for Android at [lengai.co.ke](https://lengai.co.ke/get/). I use it every day.*
 
 **[StoryYetu](https://github.com/muturierick/storyyetu-case-study)** is a home for Kenyan creative work, with tickets, recordings and memberships paid by M-Pesa.
@@ -32,10 +32,10 @@ So I now start with those things. At work I've built an offline app for field te
 
 ## Tools I use most
 
-TypeScript, Python and SQL · React, Next.js, React Native and Expo · Postgres and Supabase · Claude and other language models · Power BI and Microsoft Fabric · M-Pesa Daraja
+TypeScript, Python and SQL · React, Next.js, React Native and Expo · Postgres and Supabase · OpenAI, Claude and other language models · Power BI and Microsoft Fabric · M-Pesa Daraja
 
 ## Why you'll see little code here
 
-Most of my work belongs to clients, my employer or products whose code I keep closed, so those repositories are private. The case studies explain how they work, and I'm happy to walk you through the engineering.
+Most of my work belongs to clients, my employer or products whose code I keep closed, so those repositories are private. The case studies explain how they work, [figure-check](https://github.com/muturierick/figure-check) shows some of the code, and I'm happy to walk you through the engineering.
 
 **Talk to me:** [hello@lioncodesolutions.co.ke](mailto:hello@lioncodesolutions.co.ke) · [LinkedIn](https://www.linkedin.com/in/muturi-erick) · [lioncodesolutions.co.ke](https://lioncodesolutions.co.ke)
